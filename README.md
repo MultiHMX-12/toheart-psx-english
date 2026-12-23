@@ -12,7 +12,7 @@ Merry Christmas.
 
 ## Installation Instructions
 
-Head over to the Releases tab and grab the [Latest](https://github.com/MultiHMX-12/toheart-ps2-english/releases/latest) available.
+Head over to the Releases tab and grab the [Latest](https://github.com/MultiHMX-12/toheart-psx-english/releases/latest) available.
 Run the installer and enjoy.
 
 ## Credits
