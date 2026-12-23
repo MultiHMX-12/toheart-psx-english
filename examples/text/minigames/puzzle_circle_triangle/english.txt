@@ -1,0 +1,19 @@
+# まるさんかくしかくばつ (puzzle) graphics in English.
+# tools/ps1/build.sh draws this text over the text-free images of
+# TEXT/minigames_no_text/puzzle_circle_triangle (tools/minigames/h2h_text/stg_text.py) and imports the
+# images it lists. Edit here, not those images.
+#
+# [IMAGE] STYLE keep   an image and the style its lines use by default; "keep": nothing is
+#                      wiped (the Japanese is already gone from the no-text image)
+#   box x0,y0,x1,y1 [options] | text      drawn as large as fits; \n stacks lines
+#   para x0,y0,x1,y1 [options] [pitch=12] | text    wrapped, one line every pitch pixels
+# Options: left|center|right  fill=RRGGBB or fill=TOP-BOTTOM (gradient)  outline=RRGGBB
+#          ring=N (outline width; outline=none: no outline)  size=N  font=humming|hummingB|hummingD|gothic
+#   glyphs / glyphfont: text in the image's own font (see [block01])
+# Styles: name (big white, dark outline)  desc (small white, dark outline)  word (custom)
+# Keep each text inside its box: the game cuts most of these words out as separate sprites.
+# The # lines above each entry are the Japanese, for reference.
+
+[CHAR_S1] desc keep
+# ～キャラクターの特性について～
+box 22,7,234,22 name ring=1 outline=00004a | 

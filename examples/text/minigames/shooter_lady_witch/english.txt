@@ -1,0 +1,22 @@
+# Shooter Lady Witch (お嬢さまは魔女) in English.
+# tools/ps1/build.sh draws this text over the text-free images of
+# TEXT/minigames_no_text/shooter_lady_witch (tools/minigames/h2h_text/stg_text.py) and imports the
+# images it lists. Edit here, not those images.
+#
+# [IMAGE] STYLE          an image of this folder and the style its lines use by default
+#   box x0,y0,x1,y1 [style] [left|center|right] | text
+#       the Japanese inside the box is wiped (anything that is not the box's background)
+#       and the text drawn as large as fits; empty text only wipes the box
+#   para x0,y0,x1,y1 [style] [left|center] [pitch=14] | text
+#       a paragraph wrapped to the box width, one line every pitch pixels
+#       (\n starts a new line)
+#   erase x0,y0,x1,y1    only wipe
+# The # lines above each entry are the Japanese, for reference.
+# Styles: menu (white, dark shadow)  doc (black, how-to-play page)  title (blue bubble)
+#         how (orange)  start (pink)  quit (lavender)  loading (white, blue shadow)
+#
+# The logo and the Time's Up screen (STG_TMUP) are left as they are.
+
+[STG_TTL] how
+# せつめい
+box 148,101,240,127 how | 

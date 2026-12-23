@@ -1,0 +1,5 @@
+# Scenario overlay (077/0001) system messages: table index (u16 count + self-relative entries
+# at the 0x0A60-byte record block, see overlay.py) <TAB> English. Only the text part of a record
+# changes; {08:05} etc. are the game's variables; {n} = new line.
+0	
+1	

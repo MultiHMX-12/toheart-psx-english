@@ -1,0 +1,10 @@
+# Cast pages of the ending in English (tools/ps1/cast.py, PAK 072 items 0121-0130).
+# [EHnn] = one page; each line replaces the next Japanese line of the page, in order:
+#   Y0 Y1 STYLE | text     STYLE = head (centred heading), role (small, left), actor (centred)
+# Y0 Y1 are the rows the Japanese used. The Japanese is in the # comments.
+# Pages: EH00 .. EH07, EH03_ and EH06_ (the variants without Rio's family).
+
+[EH00]
+# ■声の出演■
+93 108 head | 
+190 204 role | 

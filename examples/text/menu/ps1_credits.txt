@@ -1,0 +1,10 @@
+# ToHeart (PS1) ending staff roll in English (tools/ps1/credits.py, item 072/0117).
+# The roll is pages 1-13 one under the other (page k starts at row 224 * (k - 1));
+# [end] is the last, still screen. One text per line:
+#   Y X SIZE | text      Y = top row of the text in the roll, X = left column on screen
+#                        (cNNN: centred on NNN), SIZE = cap height in pixels
+# Y and X are the Japanese line's, so the roll keeps its timing. Names: given name first.
+
+[roll]
+# ■スタッフ■
+11 c257 9 | 

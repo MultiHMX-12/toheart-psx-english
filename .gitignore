@@ -1,0 +1,8 @@
+/build/
+/text/
+/fonts/
+/jpsxdec/
+__pycache__/
+*.bin
+*.cue
+*.sav

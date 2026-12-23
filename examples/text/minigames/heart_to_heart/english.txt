@@ -1,0 +1,24 @@
+# Heart by Heart (ハートバイハート) in English.
+# tools/ps1/build.sh draws this text over the text-free images of
+# TEXT/minigames_no_text/heart_to_heart (tools/minigames/h2h_text/h2h_text.py) and imports the
+# images it lists. Edit here, not those images.
+#
+# [backgrounds/NAME]   the two how-to-play screens (font: FOT Pop Happiness)
+#   icon NAME x0,y0,x1,y1      an icon of the text-free image; it is lifted off its spot
+#   icon NAME jp x0,y0,x1,y1   an icon copied from the Japanese image
+#   erase x0,y0,x1,y1          paint a rectangle of the page white
+#   STYLE x,y,width | text     text with its top-left corner at x,y, wrapped at width
+#                              pixels (no width: one line per \n)
+#      {NAME} puts an icon in the text, \n starts a new line,
+#      <red>...</> another colour for part of the text
+#   styles: title  part1 (red, "Part 1")  part2 (blue, "Part 2")
+#           blue  orange  red  (the explanations)
+#           tag1  tag2  tag3   (white text on a blue / orange / red label)
+#
+# [SYS16] [SYS256_2] [SEL256_0]   sprites (font: font_16x12.png, a 16x12 bitmap font)
+#   frame_NNN | text           \n starts a second line; the size is picked to fit.
+#                              Capitals read best (the font's small a looks like an o)
+
+[backgrounds/JTTL3D_1]
+title  12,9    | 
+part1  242,13  | 

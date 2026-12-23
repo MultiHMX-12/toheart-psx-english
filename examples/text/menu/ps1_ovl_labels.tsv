@@ -1,0 +1,5 @@
+# Scenario overlay 077/0001: the pause menu sheet embedded in it (TBL1 at overlay offset 0x9DE8,
+# sub 1). key = sub/pattern; same columns and options as ps1_labels.tsv. Built by overlay.py.
+key	ja	en	opts
+1/0	セーブする		align=c span=1
+1/1	ロードする		align=c span=1
