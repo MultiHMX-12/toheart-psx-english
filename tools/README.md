@@ -10,8 +10,8 @@ own copies of the games.
 
 - Your own discs, ripped as `.bin` (MODE2/2352, one track).
 - ToHeart (2025), for its `Binary/Text/text.ttb`.
-- The PC To Heart PSE: `sys.pak` (the English letters are drawn from its font) and `Op.mpg`
-  (the opening's picture, for the lyrics).
+- The PC To Heart PSE: `sys.pak` (the English letters are drawn from its font).
+- `Op.mpg`: the PSX opening in better quality; the lyrics from op_lyrics.ass are drawn onto it, and the result replaces the PS1 movie's frames.
 - Programs:
   - `dumpsxiso` and `mkpsxiso` ([mkpsxiso](https://github.com/Lameguy64/mkpsxiso)).
   - A `mipsel-none-elf` GCC toolchain.
